@@ -23,7 +23,7 @@ jobs:
 
       - name: Build PAKTOOL
         run: |
-          pyinstaller --clean --onefile --console --name PAKTOOL PAKTOOL.py
+          pyinstaller --clean --onefile --console --name PAKTOOL --collect-all pyfiglet PAKTOOL.py
 
       - name: Upload EXE
         uses: actions/upload-artifact@v4
