@@ -320,7 +320,7 @@ class PremiumLoginSystem:
       self.print_colored('   🔧 Troubleshooting:','YELLOW')
       self.print_colored('     • Check internet connection','YELLOW')
       self.print_colored('     • Verify server status','YELLOW')
-      self.print_colored('     • Contact @XThrlen','YELLOW')
+      self.print_colored('     • Contact DAFAN','YELLOW')
       print()
       input(Fore.YELLOW+'   Press Enter to retry... '+Style.RESET_ALL)
       return False
@@ -359,7 +359,7 @@ class PremiumLoginSystem:
     print()
     if 'Invalid License Key' in message:
       self.print_colored('   🔑 Get valid license from:','YELLOW')
-      self.print_colored('      • Contact @XThrlen','YELLOW')
+      self.print_colored('      • Contact DAFAN','YELLOW')
       self.print_colored('      • Verify license format','YELLOW')
       self.print_colored('      • Check for typos','YELLOW')
     else:
@@ -669,7 +669,7 @@ class SM4:
         BUFFER.extend(X0.to_bytes(4, "big"))
         return bytes(BUFFER)
         
-TOOL_NAME = 'SRCHUB'
+TOOL_NAME = 'DAFAN'
 BASE_DIR = Path.cwd()/TOOL_NAME
 FOLDER_STRUCTURE = {'ZSDIC':['INPUT','REPACKED','EDITED','UNPACKED','SEARCH_RESULTS','COMPARE_DAT'],'MINI_OBB':['INPUT','REPACKED','EDITED','UNPACKED','SEARCH_RESULTS','COMPARE_DAT'],'OD_PAK':['INPUT','REPACKED','EDITED','UNPACKED','SEARCH_RESULTS','COMPARE_DAT'],'GAMEPATCH':['INPUT','REPACKED','EDITED','UNPACKED','SEARCH_RESULTS','COMPARE_DAT'],'ANTIRESET':['ORG_OBB','MODDED_OBB']}        
 #=================== REPACK MENU FUNCTION ==================              
@@ -4161,7 +4161,7 @@ def _make_dual_banner(banner_text, top_colour, mid_colour, bottom_colour):
 
 def show_banner():
     clear_screen()
-    banner = pyfiglet.figlet_format('  SRCHUB  ', font='ansi_shadow')
+    banner = pyfiglet.figlet_format('  DAFAN  ', font='ansi_shadow')
 
     idx = _get_banner_colour_index()
 
@@ -4186,7 +4186,7 @@ def show_banner():
     ))
 
     console.print(Panel(
-        Align.center(Text('BGMI & PUBG • Version 4.4 • Developer @XThrlen', style='bold #00ffcc')),
+        Align.center(Text('BGMI & PUBG • Version 4.4 • Developer DAFAN', style='bold #00ffcc')),
         border_style='#00ffcc',
         padding=(0, 2)
     ))
@@ -4454,7 +4454,7 @@ def sm4_secret_finder_menu(folder_type: str, BASE_DIR: Path):
 [{MC}]Input  :[/] [white]{INPUT_DIR}[/white]
 [{MC}]Output :[/] [white]{OUTPUT_DIR}[/white]
 
-[dim]Made By @XThrlen[/dim]''',
+[dim]Made By DAFAN[/dim]''',
         border_style='cyan',
         padding=(1, 3)
     ))
@@ -7604,7 +7604,7 @@ def main():
                        sm4_secret_finder_menu("SM4_UTILITY", BASE_DIR)
                      else:
                       if choice == '0':
-                        console.print(Panel('[bold green]🎉 Thank you for using SRCHUB![/bold green]',border_style='green'))
+                        console.print(Panel('[bold green]🎉 Thank you for using DAFAN![/bold green]',border_style='green'))
                         time.sleep(1.5)
                         clear_screen()
                         return None
